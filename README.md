@@ -23,4 +23,4 @@ g++ main.cpp -o app
 - First player to align 3 symbols wins
 
 ## Author
-MOHANASANKAR.M
+MOHANASANKAR . M
